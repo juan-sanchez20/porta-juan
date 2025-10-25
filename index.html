@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio | Juan sanchez</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <h1>Mi Portafolio</h1>
+            <ul>
+                <li><a href="#" class="nav-link" data-section="inicio">Inicio</a></li>
+                <li><a href="#" class="nav-link" data-section="sobre-mi">Sobre Mi</a></li>
+                <li><a href="#" class="nav-link" data-section="tecnologias">Tecnologías</a></li>
+                <li><a href="#" class="nav-link" data-section="proyectos">Proyectos</a></li>
+                <li><a href="#" class="nav-link" data-section="contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenido Principal - Ahora con el contenido de Inicio -->
+    <main class="main-content">
+        <div id="content-inicio" class="content-section active">
+            <div class="hero">
+                <h2>¡Hola! Soy Juan Sanchez</h2>
+                <div class="intro-content">
+                    <img src="images/perfil portafolio.png" alt="Mi foto" class="profile-img">
+                    <div class="intro-text">
+                        <p><strong>Estudiante de desarrollo de software | Desarrollador en formación</strong></p>
+                        <p>Bienvenido a mi portafolio digital. Aquí podrás conocer más sobre mis habilidades, proyectos y experiencia.</p>
+                        <p>Me apasiona la tecnología y estoy constantemente aprendiendo nuevas herramientas y frameworks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Otras secciones como contenido principal -->
+        <div id="content-sobre-mi" class="content-section">
+            <!-- Contenido de Sobre Mí -->
+            <h2>Sobre Mí</h2>
+            <div class="about-section">
+                <h3>Perfil Profesional</h3>
+                <p>Soy un desarrollador apasionado por crear soluciones innovadoras. Me especializo en desarrollo web y siempre busco aprender nuevas tecnologías.</p>
+                
+                <h3>Soft Skills</h3>
+                <div class="soft-skills">
+                    <div class="skill">Adaptabilidad</div>
+                    <div class="skill">Trabajo en equipo</div>
+                    <div class="skill">Resolución de problemas</div>
+                    <div class="skill">Comunicación asertiva</div>
+                    <div class="skill">Aprendizaje continuo</div>
+                    <div class="skill">Gestión del tiempo</div>
+                </div>
+
+                <h3>Formación Académica</h3>
+                <div class="education">
+                    <div class="education-item">
+                        <h4>Tecnologia de desarrollo de software</h4>
+                        <p>Uniminuto | 2024 - Actualidad</p>
+                        <ul>
+                            <li>Curso: Programación Básica</li>
+                            <li>Curso: Bases de Datos (mySQL)</li>
+                            <li>Curso: Desarrollo Web (HTML - CSS)</li>
+                            <li>Curso: JavaScript</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="content-tecnologias" class="content-section">
+            <!-- Contenido de Tecnologías -->
+            <h2>Tecnologías que Domino</h2>
+            <div class="tech-categories">
+                <div class="tech-category">
+                    <h3>🖥️ Frontend</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">HTML5</div>
+                        <div class="tech-item">CSS3</div>
+                        <div class="tech-item">JavaScript</div>
+                        <div class="tech-item">React</div>
+                    </div>
+                </div>
+                
+                <div class="tech-category">
+                    <h3>⚙️ Backend</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">Node.js</div>
+                        <div class="tech-item">Python</div>
+                        <div class="tech-item">MySQL</div>
+                        <div class="tech-item">Posgrest</div>
+                    </div>
+                </div>
+                
+                <div class="tech-category">
+                    <h3>🛠️ Herramientas</h3>
+                    <div class="tech-grid">
+                        <div class="tech-item">Git</div>
+                        <div class="tech-item">VS Code</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="content-proyectos" class="content-section">
+            <!-- Contenido de Proyectos -->
+            <h2>Proyectos</h2>
+            <div class="project-grid">
+                <div class="project-card">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgICA8cmVjdCB4PSIyMCIgeT0iMjAiIHdpZHRoPSIyNjAiIGhlaWdodD0iMTYwIiByeD0iMTAiIGZpbGw9IiMyZDM3NDgiIHN0cm9rZT0iIzRhNTU2OCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cmVjdCB4PSIyNSIgeT0iMjUiIHdpZHRoPSIyNTAiIGhlaWdodD0iMzAiIHJ4PSI1IiBmaWxsPSIjNGE1NTY4Ii8+CiAgICA8dGV4dCB4PSI0MCIgeT0iNDUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0id2hpdGUiPuKUhyBMaXN0YSBkZSBUYXJlYXM8L3RleHQ+CiAgICA8cmVjdCB4PSIzMCIgeT0iNjUiIHdpZHRoPSIyMDAiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjMWEyMDJjIiBzdHJva2U9IiM0YTU1NjgiIHN0cm9rZS13aWR0aD0iMSIvPgogICAgPHRleHQgeD0iMzUiIHk9IjgyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTAiIGZpbGw9IiNhMGFlYzAiPkVzY3JpYmUgdW5hIG51ZXZhIHRhcmVhLi4uPC90ZXh0PgogICAgPHJlY3QgeD0iMjQwIiB5PSI2NSIgd2lkdGg9IjMwIiBoZWlnaHQ9IjI1IiByeD0iMyIgZmlsbD0iIzM4YTE2OSIvPgogICAgPHRleHQgeD0iMjQ5IiB5PSI4MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSJ3aGl0ZSI+KzwvdGV4dD4KICAgIDxyZWN0IHg9IjMwIiB5PSIxMDAiIHdpZHRoPSIyNDAiIGhlaWdodD0iMjAiIHJ4PSIzIiBmaWxsPSIjMmQzNzQ4Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MCIgY3k9IjExMCIgcj0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGE1NTY4IiBzdHJva2Utd2lkdGg9IjEiLz4KICAgIDx0ZXh0IHg9IjUwIiB5PSIxMTUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMCIgZmlsbD0id2hpdGUiPkNvbXByYXIgdsOtdmVyZXM8L3RleHQ+CiAgICA8cmVjdCB4PSIzMCIgeT0iMTI1IiB3aWR0aD0iMjQwIiBoZWlnaHQ9IjIwIiByeD0iMyIgZmlsbD0iIzJkMzc0OCIvPgogICAgPGNpcmNsZSBjeD0iNDAiIGN5PSIxMzUiIHI9IjUiIGZpbGw9IiMzOGExNjkiLz4KICAgIDxwYXRoIGQ9Ik0zNyAxMzMgTDM5IDEzNiBMNDMgMTMxIiBzdHJva2U9IndoaXRlIiBzdHJva2Utd2lkdGg9IjEuNSIgZmlsbD0ibm9uZSIvPgogICAgPHRleHQgeD0iNTAiIHk9IjE0MCIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEwIiBmaWxsPSIjYTBhZWMwIiB0ZXh0LWRlY29yYXRpb249ImxpbmUtdGhyb3VnaCI+UmV1bmnDs24gY29uIGVxdWlwbzwvdGV4dD4KICAgIDxyZWN0IHg9IjMwIiB5PSIxNTAiIHdpZHRoPSIyNDAiIGhlaWdodD0iMjAiIHJ4PSIzIiBmaWxsPSIjMmQzNzQ4Ii8+CiAgICA8Y2lyY2xlIGN4PSI0MCIgY3k9IjE2MCIgcj0iNSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGE1NTY4IiBzdHJva2Utd2lkdGg9IjEiLz4KICAgIDx0ZXh0IHg9IjUwIiB5PSIxNjUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMCIgZmlsbD0id2hpdGUiPkVzdHVkaWFyIEphdmFTY3JpcHQ8L3RleHQ+Cjwvc3ZnPg==" alt="Proyecto 1">
+                    <div class="project-info">
+                        <h3>Sitio Web de Tareas</h3>
+                        <p>Aplicación web para gestión de tareas diarias desarrollada con HTML, CSS y JavaScript.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">HTML</span>
+                            <span class="tech-tag">CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="project-card">
+                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzAwIiBoZWlnaHQ9IjIwMCIgdmlld0JveD0iMCAwIDMwMCAyMDAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CiAgICA8cmVjdCB4PSIyMCIgeT0iMjAiIHdpZHRoPSIyNjAiIGhlaWdodD0iMTYwIiByeD0iMTAiIGZpbGw9IiMyZDM3NDgiIHN0cm9rZT0iIzRhNTU2OCIgc3Ryb2tlLXdpZHRoPSIyIi8+CiAgICA8cmVjdCB4PSIzMCIgeT0iMzAiIHdpZHRoPSIyNDAiIGhlaWdodD0iNDAiIHJ4PSI1IiBmaWxsPSIjMWEyMDJjIi8+CiAgICA8cmVjdCB4PSIzNSIgeT0iMzUiIHdpZHRoPSIyMzAiIGhlaWdodD0iMzAiIHJ4PSIzIiBmaWxsPSIjMmQzNzQ4Ii8+CiAgICA8dGV4dCB4PSI0NSIgeT0iNTUiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxNCIgZmlsbD0iIzY4ZDM5MSI+MTIzLjQ1PC90ZXh0PgogICAgPHJlY3QgeD0iMzUiIHk9Ijg1IiB3aWR0aD0iNDAiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjNGE1NTY4Ii8+CiAgICA8dGV4dCB4PSI0NyIgeT0iMTAyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IndoaXRlIj5DPC90ZXh0PgogICAgPHJlY3QgeD0iODUiIHk9Ijg1IiB3aWR0aD0iNDAiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjNGE1NTY4Ii8+CiAgICA8dGV4dCB4PSI5NSIgeT0iMTAyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IndoaXRlIj7CtjwvdGV4dD4KICAgIDxyZWN0IHg9IjEzNSIgeT0iODUiIHdpZHRoPSI0MCIgaGVpZ2h0PSIyNSIgcng9IjMiIGZpbGw9IiM0YTU1NjgiLz4KICAgIDx0ZXh0IHg9IjE0NSIgeT0iMTAyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IndoaXRlIj4lPC90ZXh0PgogICAgPHJlY3QgeD0iMTg1IiB5PSI4NSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjI1IiByeD0iMyIgZmlsbD0iI2U1M2UzZSIvPgogICAgPHRleHQgeD0iMTk3IiB5PSIxMDIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0id2hpdGUiPuKIvTwvdGV4dD4KICAgIDxyZWN0IHg9IjM1IiB5PSIxMTUiIHdpZHRoPSI0MCIgaGVpZ2h0PSIyNSIgcng9IjMiIGZpbGw9IiM3MTgwOTYiLz4KICAgIDx0ZXh0IHg9IjUyIiB5PSIxMzIiIGZvbnQtZmFtaWx5PSJBcmlhbCIgZm9udC1zaXplPSIxMiIgZmlsbD0id2hpdGUiPjc8L3RleHQ+CiAgICA8cmVjdCB4PSI4NSIgeT0iMTE1IiB3aWR0aD0iNDAiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjNzE4MDk2Ii8+CiAgICA8dGV4dCB4PSIxMDIiIHk9IjEzMiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSJ3aGl0ZSI+ODwvdGV4dD4KICAgIDxyZWN0IHg9IjEzNSIgeT0iMTE1IiB3aWR0aD0iNDAiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjNzE4MDk2Ii8+CiAgICA8dGV4dCB4PSIxNTIiIHk9IjEzMiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSJ3aGl0ZSI+OTwvdGV4dD4KICAgIDxyZWN0IHg9IjE4NSIgeT0iMTE1IiB3aWR0aD0iNDAiIGhlaWdodD0iMjUiIHJ4PSIzIiBmaWxsPSIjZTUzZTNlIi8+CiAgICA8dGV4dCB4PSIxOTciIHk9IjEzMiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSJ3aGl0ZSI+4oi8PC90ZXh0PgogICAgPHJlY3QgeD0iMzUiIHk9IjE0NSIgd2lkdGg9IjQwIiBoZWlnaHQ9IjI1IiByeD0iMyIgZmlsbD0iIzcxODA5NiIvPgogICAgPHRleHQgeD0iNTIiIHk9IjE2MiIgZm9udC1mYW1pbHk9IkFyaWFsIiBmb250LXNpemU9IjEyIiBmaWxsPSJ3aGl0ZSI+NDwvdGV4dD4KICAgIDxyZWN0IHg9Ijg1IiB5PSIxNDUiIHdpZHRoPSI0MCIgaGVpZ2h0PSIyNSIgcng9IjMiIGZpbGw9IiM3MTgwOTYiLz4KICAgIDx0ZXh0IHg9IjEwMiIgeT0iMTYyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IndoaXRlIj41PC90ZXh0PgogICAgPHJlY3QgeD0iMTM1IiB5PSIxNDUiIHdpZHRoPSI0MCIgaGVpZ2h0PSIyNSIgcng9IjMiIGZpbGw9IiM3MTgwOTYiLz4KICAgIDx0ZXh0IHg9IjE1MiIgeT0iMTYyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IndoaXRlIj42PC90ZXh0PgogICAgPHJlY3QgeD0iMTg1IiB5PSIxNDUiIHdpZHRoPSI0MCIgaGVpZ2h0PSIyNSIgcng9IjMiIGZpbGw9IiNlNTNlM2UiLz4KICAgIDx0ZXh0IHg9IjIwMCIgeT0iMTYyIiBmb250LWZhbWlseT0iQXJpYWwiIGZvbnQtc2l6ZT0iMTIiIGZpbGw9IndoaXRlIj4tPC90ZXh0Pgo8L3N2Zz4=" alt="Proyecto 2">
+                    <div class="project-info">
+                        <h3>Calculadora Interactiva</h3>
+                        <p>Calculadora web con funciones básicas y operaciones avanzadas.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">CSS</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div id="content-contacto" class="content-section">
+            <!-- Contenido de Contacto -->
+            <h2>Contacto</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <span class="contact-icon">📧</span>
+                    <div>
+                        <h3>Email</h3>
+                        <p>juanchobarcelona2005@gmail.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">📱</span>
+                    <div>
+                        <h3>Teléfono</h3>
+                        <p>+57 3132803166</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">💼</span>
+                    <div>
+                        <h3>LinkedIn</h3>
+                        <p>linkedin.com/in/tunombre</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <span class="contact-icon">🐱</span>
+                    <div>
+                        <h3>GitHub</h3>
+                        <p>https://github.com/juan-sanchez20</p>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-actions">
+                <button class="btn-copy" data-copy="juanchobarcelona2005@gmail.com">Copiar Email</button>
+                <button class="btn-copy" data-copy="+57 3132803166">Copiar Teléfono</button>
+                <button class="btn-copy" data-copy="https://www.linkedin.com/in/juan-s%C3%A1nchez-sanchez-b39a50394/">Copiar LinkedIn</button>
+                <button class="btn-copy" data-copy="https://github.com/juan-sanchez20">Copiar GitHub</button>
+
+                <a href="https://drive.google.com/file/d/1yuXLBiCLmkLXh9fVixV8EnuCvA18vrsa/view?usp=sharing" class="btn-download" target="_blank">
+                    📄 Descargar Hoja de Vida
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modales para cada sección (mantenemos los modales para otros usos si es necesario) -->
+    
+    <!-- Modal Sobre Mí -->
+    <div id="modal-sobre-mi" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Sobre Mí</h2>
+            <div class="modal-body">
+                <!-- Contenido igual al de la sección -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Tecnologías -->
+    <div id="modal-tecnologias" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Tecnologías que Domino</h2>
+            <div class="modal-body">
+                <!-- Contenido igual al de la sección -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Proyectos -->
+    <div id="modal-proyectos" class="modal">
+        <div class="modal-content large-modal">
+            <span class="close-modal">&times;</span>
+            <h2>Mis Proyectos</h2>
+            <div class="modal-body">
+                <!-- Contenido igual al de la sección -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Contacto -->
+    <div id="modal-contacto" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Contacto</h2>
+            <div class="modal-body">
+                <!-- Contenido igual al de la sección -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
